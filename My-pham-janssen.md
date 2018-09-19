@@ -1,0 +1,11 @@
+Thương hiệu có những dòng sản phẩm dành riêng cho các loại da như da lão hóa, da bị nhiễm corticoid, da mụn, nám, tàn nhang… 
+[Janssen Cosmetics](http://gialinhskincare.vn/) là một trong những thương hiệu dược mỹ phẩm lâu đời của Đức, có mặt tại hơn 80 quốc gia với hơn 250 sản phẩm bán lẻ.
+Theo Tiến sĩ, bác sĩ da liễu Trần Ngọc Ánh, những sản phẩm chăm sóc da này đã được đưa vào các liệu trình điều trị cho những bệnh nhân gặp vấn đề về da cách đây hơn 10 năm.
+Nhờ các thành phần có hoạt tính cao chiết xuất từ thiên nhiên, không hóa chất bảo quản, sản phẩm chăm sóc da của [my pham janssen](http://gialinhskincare.vn/) Cosmetics được các bác sĩ da liễu đánh giá cao. Thương hiệu hướng tới xu hướng làm đẹp tự nhiên, mang lại làn da khỏe đẹp từ bên trong.
+Với thành phần chính chiết xuất từ rau má, cây đậu chổi, rễ cam thảo, hoa cúc, hạt dẻ ngựa, tinh dầu hạt echium và hoa hướng dương…, bộ sản phẩm Sensitive Skin Complex dành cho da nhạy cảm giúp giải quyết những tình trạng kích ứng da, giảm bớt các triệu chứng mẩn đỏ, căng da đồng thời cải thiện, phục hồi hàng rào bảo vệ Hydrolipid cho da… Sản phẩm hỗ trợ điều trị những làn da bị nhiễm corticoid do sử dụng kem trộn gây nên.
+Hướng đến công dụng chống lão hóa, xóa nhăn da, mang lại độ đàn hồi và kích thích sự hoạt động tái tạo tế bào mới cho da, bộ sản phẩm phục hồi da như Perfect Lift Cream, Tri - Care Eye Cream của Janssen Cosmetics được sản xuất từ những hợp chất tự nhiên.
+Ngoài ra, sản phẩm [cham soc da](https://congngheseo.net/janssen-cosmetics-thuong-hieu-my-pham-duc.t7708.html) của thương hiệu còn chứa nhiều thành phần tốt cho da như nordihydroguaiaretic acid, oleanolic acid giúp điều hòa tuyến bã nhờn; bisabolol, tinh chất lô hội giúp giảm viêm, dịu da; chiết xuất polysaccharides, axit amin từ nấm và tảo đỏ giúp thu nhỏ lỗ chân lông và sáng da.
+
+Với mỗi loại da, Janssen Cosmetics có những dòng sản phẩm chuyên biệt, giúp cân bằng chức năng tự nhiên của da, mang lại cho làn da sự mịn màng, khỏe khoắn…
+
+Sản phẩm của Janssen Cosmetics có mặt trên 40 đại lý, các viện chăm sóc da, các spa chuyên về làm đẹp trên toàn quốc.
