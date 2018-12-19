@@ -1,5 +1,5 @@
 Hơn 45.000 căn nhà nằm dọc theo hệ thống 6 tuyến metro đón đầu cơ hội kết nối trục hạ tầng hiện đại nhất TP HCM vào 2-3 năm tới.
-Khảo sát của VnExpress, hơn một tháng qua có cả chục dự án mới xuất hiện ăn theo trục hạ tầng [Metro star](https://batdongsan.itr.vn/1-can-ban/55-metro-star-quan-9.html) (6 tuyến) dù hiện nay chỉ có tuyến đầu tiên từ Bến Thành đến Suối Tiên đang xây dựng. Các tuyến còn lại khởi động chậm hơn, song vẫn tạo hiệu ứng tích cực trên thị trường bất động sản.
+Khảo sát của VnExpress, hơn một tháng qua có cả chục dự án mới xuất hiện ăn theo trục hạ tầng [Metro star](http://metrostar.itr.vn/) (6 tuyến) dù hiện nay chỉ có tuyến đầu tiên từ Bến Thành đến Suối Tiên đang xây dựng. Các tuyến còn lại khởi động chậm hơn, song vẫn tạo hiệu ứng tích cực trên thị trường bất động sản.
 ![metro star](https://batdongsan.itr.vn/images/com_adsmanager/contents/metro-star-qu-n-9_55_1.jpg)
 Đầu tháng 11/2015, Hưng Thịnh công bố dự án Lavita Garden (phường Trường Thọ, Thủ Đức) nằm ngay ngã tư Bình Thái, gần ga số 10 của tuyến Metro star Bến Thành - Suối Tiên. Công ty N.H.O chào bán căn hộ First Home Premium Bình Thọ, nằm gần ga số 9. Hongkong Land và SonKim Land tung ra dự án hạng sang Nassim Thảo Điền, gần ga ga số 7. vinhomes central park vẫn dồn dập bung hàng gần ga số 5.
 
