@@ -9,7 +9,7 @@ Tuyến Metro star từ Đại lộ Nguyễn Văn Linh đến Bến Cát, Thạn
 
 Trong khi đó, nếu lấy cột mốc là 12 tháng qua, các tuyến dự án metro star có lộ trình theo trục giao thông Bến Thành - Tân Kiên, Trường Chinh - Phú Lâm, Bảy Hiền - Bến xe Cần Giuộc cũng đón nhận gần 20 dự án bất động sản mới ở đủ các phân khúc từ vừa túi tiền đến trung và cao cấp.  
 
-Địa ốc bao vây các tuyến [Metro star](https://batdongsan.itr.vn/1-can-ban/55-metro-star-quan-9.html)
+Địa ốc bao vây các tuyến [Căn hộ Metro star](http://metrostar.itr.vn/)
 
 Cùng với hệ thống cao tốc, vành đai, cầu vượt được đầu tư quy mô, bài bản, tuyến metro số một Bến Thành - Suối Tiên đang thi công đã góp phần thúc đẩy nguồn cung của khu Đông TP HCM tăng mạnh. Ảnh: Vũ Lê 
 
@@ -17,11 +17,11 @@ Báo cáo của Công ty Khải Hoàn Land, nguồn cung nhà ở mới nằm d�
 
 Tại hội thảo bất động sản "Theo dấu dòng tiền" diễn ra hôm 24/11, Giám đốc điều hành Công ty CBRE Việt Nam, Marc Townsend cho rằng việc các dự án lần lượt xuất hiện xung quanh hệ thống metro là xu thế tất yếu, và có thể mạnh dần trong thời gian tới. Ông còn tin rằng trong vài năm nữa hệ thống các tuyến metro hiện đại sẽ từng bước làm thay đổi xu hướng đầu tư cũng như tiêu dùng trên thị trường địa ốc.
 
-Trước đó, ông Marc Townsend cũng từng nhận định metro sẽ quyết định sự thắng thua của các chủ đầu tư bất động sản trong tương lai, nhanh thì chưa xác định được thời gian cụ thể nhưng chậm thì một vài thập niên nữa. "Mức giá đất giữa các khu gần hoặc xa  [ct plaza metro](https://batdongsan.itr.vn/1-can-ban/55-metro-star-quan-9.html) sẽ có sự khác biệt khoảng 25% tùy vị trí", ông dự báo.
+Trước đó, ông Marc Townsend cũng từng nhận định metro sẽ quyết định sự thắng thua của các chủ đầu tư bất động sản trong tương lai, nhanh thì chưa xác định được thời gian cụ thể nhưng chậm thì một vài thập niên nữa. "Mức giá đất giữa các khu gần hoặc xa  [căn hộ quận 9](https://duanquan9.net/can-ho-quan-9.html) sẽ có sự khác biệt khoảng 25% tùy vị trí", ông dự báo.
 
 Giám đốc Bộ phận Nghiên cứu Tư vấn Cushman & Wakefield Châu Á Thái Bình Dương - Sigrid Zialcita nhận định, các dự án nhà ở gần metro hoặc các trạm dừng thường được tăng giá trị nhờ được hưởng những thuận lợi về giao thông. Đặc biệt, những dự án được xây dựng có kèm theo khối đế bán lẻ càng phát huy tốt vai trò dịch vụ, thương mại.
 
-Nữ chuyên gia này cho hay, tại Singapore, các [du an ct plaza metro](https://batdongsan.itr.vn/1-can-ban/55-metro-star-quan-9.html) nhà ở tư nhân có vị trí tốt và nằm gần các trạm trung chuyển của hệ thống tàu điện có giá trung bình cao hơn 10-15% so với những dự án nằm ở vị trí xa hơn. Một điểm khác biệt nữa là những dự án kết nối tốt với metro còn có khả năng hồi phục nhanh hơn các vị trí khác nếu thị trường bị suy thoái.
+Nữ chuyên gia này cho hay, tại Singapore, các [du an quan 9](https://duanquan9.net/du-an-quan-9.html) nhà ở tư nhân có vị trí tốt và nằm gần các trạm trung chuyển của hệ thống tàu điện có giá trung bình cao hơn 10-15% so với những dự án nằm ở vị trí xa hơn. Một điểm khác biệt nữa là những dự án kết nối tốt với metro còn có khả năng hồi phục nhanh hơn các vị trí khác nếu thị trường bị suy thoái.
 
 "Chúng tôi tin rằng tác động lên giá cả ở TP HCM sẽ còn rõ nét hơn, bởi lẽ những tuyến metro đang được xây dựng là hệ thống tàu điện đầu tiên của thành phố”, bà Sigrid Zialcita đánh giá. 
 
