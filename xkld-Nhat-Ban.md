@@ -1,0 +1,8 @@
+Lao động làm thủ tục trước khi đi làm việc ở nước ngoài.
+Thời gian gần đây, có một số môi giới [xuất khẩu lao động nhật bản phí rẻ](http://xuatkhaulaodongmh.vn/tin-tuc/nhat-ban-la-nuoc-co-lua-chon-so-1-cua-lao-dong-di-xuat-khau-tai-viet-nam.html) xúi giục người lao động rằng “sau khi xin tị nạn 6 tháng ở Nhật Bản thì có thể ở lại làm việc”. Trước thông tin này, Đại sứ quán Nhật Bản tại Việt Nam khẳng định, kể từ tháng 1-2018, chế độ chứng nhận tị nạn tại Nhật Bản đã được chấn chỉnh, theo đó trường hợp người xin chứng nhận tị nạn nhưng không thực sự là người tị nạn thì sẽ không được phép làm việc và cư trú, có thể bị cưỡng chế về nước. Hiện tại, chưa có ai chỉ làm thủ tục xin chứng nhận tị nạn mà được cấp phép làm việc.
+
+Theo thông tin từ Đại sứ quán Nhật Bản tại Việt Nam, việc xin tị nạn là trường hợp người dân bị chính phủ nước sở tại bức hại đến mức phải bỏ trốn đến Nhật Bản cầu xin sự bảo vệ của Chính phủ Nhật Bản. Thực tập sinh kỹ năng nhận được sự hỗ trợ của chính phủ nước sở tại để đến Nhật Bản không thể là người tị nạn.
+
+“Cho tới nay chưa từng có thực tập sinh kỹ năng Việt Nam nào được chứng nhận là người tị nạn ở Nhật Bản”, Đại sứ quán Nhật Bản tại Việt Nam nhấn mạnh.
+
+Đại sứ quán Nhật Bản tại Việt Nam cảnh báo, người lao động muốn sang Nhật Bản làm việc đừng để bị môi giới lừa đảo bởi những thông tin sai lệch. Nên tìm kiếm công ty [xuất khẩu lao động nhật bản uy tín](http://xuatkhaulaodongmh.vn/tin-tuc/9-dieu-can-biet-ve-muc-luong-xuat-khau-lao-dong-nhat-ban-2018.html) để được tư vấn và làm hồ sơ tham khảo website [http://xuatkhaulaodongmh.vn/](http://xuatkhaulaodongmh.vn/)
