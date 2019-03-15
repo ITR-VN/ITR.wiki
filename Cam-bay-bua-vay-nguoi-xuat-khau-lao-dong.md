@@ -4,7 +4,7 @@ Thủ tục giản đơn bao nhiêu thì hiểm họa tiềm tàng bấy nhiêu,
 
 Không thể khác
 Thực sự quan ngại khi làn sóng xuất khẩu lao động (XKLĐ) bất hợp pháp trên địa bàn huyện Tương Dương ngày càng tăng mạnh, ghi nhận trên dưới 3.000 người. Tình trạng này xuất hiện nhan nhản tại tất cả 17 xã và thị trấn Hòa Bình, đối với đồng bào đây là hình thức khả dĩ nhất để thoát khỏi nghèo đói.
-* Xem thêm [http://xuatkhaulaodongmh.vn](xuất khẩu lao động nhật bản phí rẻ)
+* Xem thêm [**xuất khẩu lao động nhật bản phí rẻ**](http://xuatkhaulaodongmh.vn)
 Qua tìm hiểu được biết, nếu đi theo dạng chính ngạch người lao động phải đáp ứng đầy đủ các quy định ngặt nghèo của từng quốc gia (giấy chứng nhận sức khỏe; chứng nhận kỹ năng, nghiệp vụ; chi phí xuất khẩu; viết thông nói thạo…), với các thị trường tiềm năng (Nhật Bản, Hàn Quốc…) tiêu chí càng khó nhằn hơn gấp bội.
 
 Trong khi đó tại các huyện vùng cao như Tương Dương chủ yếu là lao động phổ thông, số lượng qua đào tạo rất khiêm tốn. Đại bộ phận đồng bào lại là người dân tộc, phần nhiều vẫn ngại ngần trong quá trình giao tiếp nên việc theo học các lớp chuyên môn không thực sự khả thi. Sau cùng, then chốt hơn cả là vấn đề kinh phí, việc cùng lúc chi ra hàng ngàn USD không phải ai cũng đảm đương nổi.
@@ -22,7 +22,7 @@ Chẳng phân biệt già trẻ, lớn bé, miễn sức khỏe đảm bảo là
 
 Điển hình phải kể đến hộ ông Vi Thanh Ngọc, trú tại bản Côi. Cái tuổi nó đuổi xuân đi, những năm gần đây sức khỏe giảm sút vợ chồng ông Ngọc không còn đủ sức lên nương lên rẫy, thành thử cơm ăn áo mặc phó mặc cả vào đàn con xa xứ. “Xuất ngoại” đầu tiên là Vi Trung Hoàng (SN 1986, con trai út của ông Ngọc), khi thấy tạm ổn Hoàng dẫn theo vợ là chị Lô Thị Thanh, kế đó là 2 anh trai, Vi Trọng Khuyên và Vi Văn Ỏn.
 LIÊN HỆ
-Số [http://xuatkhaulaodongmh.vn/](71 hoang van thai), Quận Thanh Xuân, Hà Nội
+Số [**71 hoang van thai**](http://xuatkhaulaodongmh.vn/), Quận Thanh Xuân, Hà Nội
 Mr Thành 0379 1 56789
 Mr Ninh 0961 636 606
 CSKH 0839 64 6789
