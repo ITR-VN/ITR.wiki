@@ -1,0 +1,7 @@
+Tọa lạc bên sông Bến Cát và công viên văn hóa quận Gò Vấp, Khu căn hộ [Muong Thanh Go Vap](http://duangovap.net/du-an/du-an-can-ho-muong-thanh-go-vap.html) cách trung tâm thành phố, theo trục đường Hai Bà Trưng - Phan Đình Phùng - Nguyễn Kiệm - Nguyễn Oanh, khoảng 10km.
+![muong thanh go vap](https://farm8.staticflickr.com/7840/33563353588_c1376ba82c_b.jpg)
+Mường Thanh Gò Vấp [can ho gia re](https://batdongsan.itr.vn/ket_qua_tim_kiem.html?new_search=1&ad_tags=can%20ho%20gia%20re) sở hữu một vị trí khá đắc địa, là khu vực gồm nhiều chung cư, cao ốc, là cửa ngõ nối thông với các tỉnh Đông Nam Bộ, Tây Nam Bộ, đi Campuchia, đồng thời cũng là tuyến đường tắt sang tỉnh Bình Dương.
+
+Từ dự án Mường Thanh Gò Vấp quý khách chỉ mất vài phút để di chuyển đến các khu trung tâm, sân bay Tân Sơn Nhất hay đi ra 6 tỉnh lân cận: Bình Dương, Tây Ninh, Đồng Nai, Bà Rịa Vũng Tàu, Long An và Tiền Giang. Nằm trong khu vực hội tụ nhiều giá trị văn hoá, giáo dục dự án Mường Thanh Gò Vấp nổi lên như một khu đô thị kiểu mẫu đem đến những trải nghiệm mới mẻ về cuộc sống tiện nghi.
+
+Dự án được đầu tư các tiện ích đẳng cấp, chất lượng quốc tế như trường học, cung văn hóa, khu mua sắm, khu ẩm thực, cà phê cao cấp, khu vui chơi giải trí, viện 175, gym, spa, sân bóng…. Những tiện ích thiết thực này sẽ giúp cuộc sống của cả gia đình bạn trở nên tiện lợi hơn, giờ đây bạn hoàn toàn có thể trải nghiệm những dịch vụ chất lượng mà không cần phải đi đâu xa, không cần tốn nhiều thời gian để di chuyển.
