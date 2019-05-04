@@ -1,5 +1,7 @@
 Tổng thể dự án **[Nhà Phường 10 Gò Vấp](http://datxanhgovap.com.vn/nha-phuong-10-go-vap.html)** được xây dựng trên nền đất rộng 20.000m2, được phát triển theo mô hình căn hộ studio kết hợp mua sắm – giải trí - ẩm thực theo phong cách "street style", gồm 558 căn hộ cao 5 tầng. Trong đó có 226 căn shophouse nằm ở tầng 1 – 2 từ 70 – 90m2 và 332 căn hộ studio nằm tại tầng 3 – 4 với diện tích 30 – 45m2.
+
 ![Nha phuong 10 Go Vap](https://batdongsan.itr.vn/media/k2/items/cache/0548677e6432786dd8df61eb3aaec139_XL.jpg)
+
 Khác với mô hình trung tâm mua sắm trong nhà, **[Nhà phố liền kề GÒ Vấp](http://duangovap.net/)** Gòn định hướng trở thành tuyến phố thương mại không gian mở phong cách phố đi bộ đầu tiên tại Bắc Sài Gòn. Khi hoàn thành, đây sẽ là tổ hợp liên hoàn gồm khu phố thời trang thiết kế Việt, trung tâm ẩm thực, khu làm đẹp thư giãn, khu hồ bơi đáy kính cùng các quán bar, pub cho giới trẻ. Độ thấp tầng của dự án vừa đảm bảo quy hoạch của đô thị Bắc Sài Gòn, đồng thời kết hợp cùng vật liệu và nội thất để tạo nên phong cách kiến trúc bán cổ điển. Giữa các khối nhà sẽ kết nối với nhau bằng những chiếc cầu đi bộ trên không.
 
 Hơn 226 sàn thương mại diện tích từ 60-120m2 sẽ được bố trí tại tầng trệt và tầng một của các block. Ngay từ cổng vào, khách hàng có thể tiếp cận các cửa hàng mua sắm, nhà hàng, quán cà phê... nằm dọc xuyên suốt tuyến phố đi bộ ngoài trời. Việc ứng dụng vật liệu lót đá granite tạo cho tuyến phố sẽ vẻ ngoài hiện đại, ảnh hưởng từ các công trình phố thương mại quốc tế khác.
