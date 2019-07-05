@@ -1,0 +1,13 @@
+Trong lần mở bán đầu tiên cuối năm 2017, 100% căn hộ đợt 1 của **[Centum Wealth Complex](https://duanquan9.net/du-an-quan-9/du-an-centum-wealth-complex.html)** đã nhanh chóng tìm được chủ nhân. Dựa trên đánh giá nhu cầu thực tế và sự tin tưởng của khách hàng, mới đây chủ đầu tư Bách Phú Thịnh đã tiếp tục tung ra thị trường 80 căn hộ được đánh giá là sở hữu tầm nhìn thoáng rộng, hướng đẹp nhất.
+
+Tọa lạc ngay tại khu trung tâm hành chính quận 9, Centum Wealth Complex còn có điểm mạnh là giao lộ giữa đường Phan Chu Trinh và **[đường Song Hành xa lộ Hà Nội](http://metrostar.itr.vn/)** làm cho việc di chuyển đi lại đến các khu vực lân cận dễ dàng và nhanh chóng. Dự án nằm trên diện tích lên đến 11.582 m2 có mật độ xây dựng trong khoảng 36% với khuôn viên rộng dành cho các công trình cảnh quan, hồ bơi, sân tennis, lối dạo bộ, hoa viên nội khu...
+
+Centum Wealth Complex gồm 544 căn hộ với 4 loại hình khác nhau: căn hộ từ 2 – 3 phòng ngủ, căn hộ sân vườn, căn hộ duplex, căn hộ shophouse. Trong đó, căn hộ 2 – 3 phòng ngủ chiếm đa số hướng đến những chủ nhân trẻ, hiện đại mong muốn nâng cấp cuộc sống lên một tầm cao mới. Ngoài ra, nhờ nằm ở trục đường vàng dự án này còn quy hoạch thêm khu vực cho thuê thương mại, dịch vụ công cộng, nhà trẻ diện tích 2.240 m2 bồi đắp thêm tiện ích nội khu đẳng cấp cho cư dân. Theo đại diện chủ đầu tư, Centum Wealth Complex dự kiến sẽ hoàn thành vào quý II năm 2020.
+
+Công ty TNHH Bách Phú Thịnh (liên doanh giữa Thuduc House và tập đoàn Daewon Hàn Quốc) và Ngân hàng Thương mại CP Ngoại thương Việt Nam (Vietcombank) – chi nhánh Gia Định đã ký kết hợp đồng hợp tác tài trợ tín dụng cho khách hàng mua dự án Centum Wealth Complex.
+
+Cụ thể, ngân hàng Vietcombank là đơn vị bảo lãnh và hỗ trợ khách hàng mua căn hộ tại dự án Centum Wealth Complex **[căn hộ quận 9](https://duanquan9.net/can-ho-quan-9.html)**. Khách hàng được vay vốn với hạn mức tối đa giá trị hợp đồng mua nhà trong thời gian lên đến 20 năm. Đặc biệt, 50 khách hàng đầu tiên vay vốn sẽ nhận được những phần quà hấp dẫn từ Ngân hàng Vietcombank.
+
+Centum Wealth Complex là dự án khu phức hợp cao cấp được phát triển trên diên tích đất 11.582 m2s với 544 căn hộ. Dự án còn có trung tâm thương mại dịch vụ, hồ bơi, nhà trẻ, khu giải trí, cắm trại, thể thao, tổ chức tiệc ngoài trời… .
+
+Centum Wealth Complex tọa lạc ở vị trí đắc địa ngay trung tâm hành chính quận 9, gần kề trạm bộ hành của tuyến Metro, giao lộ giữa đường Phan Chu Trinh và đường Song Hành xa lộ Hà Nội. **[xem thêm metro star](http://metrostar.itr.vn)**
