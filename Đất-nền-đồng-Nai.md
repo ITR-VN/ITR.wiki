@@ -1,0 +1,9 @@
+Theo Hiệp hội, cao điểm thị trường [đất nền đồng nai](https://batdongsan.itr.vn/dat-nen-dong-nai.html) thường rơi vào thời điểm cuối năm nên sẽ có khởi sắc hơn; trong đó, phân khúc nhà ở bình dân, có giá vừa túi tiền sẽ tăng trưởng mạnh và cùng với phân khúc nhà ở trung cấp sẽ tiếp tục giữ vai trò chủ đạo của thị trường địa ốc. ví dụ dự án [viva park](https://batdongsan.itr.vn/1-can-ban/49-du-an-khu-do-thi-viva-park-gia.html)
+
+Sự lệch pha cung về phân khúc trung và cao cấp, sự thiếu hụt cung vừa túi tiền nên dường như những sản phẩm có mức giá 1.5-1.8 tỉ đồng/căn ở khu lân cận Tp.HCM ra hàng nhanh chóng được mua lại. Đó là thực tế đang diễn ra ở thời điểm cuối năm tại khu ven Tp.HCM.
+
+Theo các doanh nghiệp BĐS, việc giao dịch trên thị trường giảm so với cùng kỳ là điều dễ hiểu bởi nguồn cung mới bung ra rất ít nên tổng lượng giao dịch chắc chắn đi xuống. Tuy nhiên, thực tế thì các căn hộ có mức giá trên dưới 2 tỉ đồng/căn, kết nối giao thông thuận tiện với khu vực Tp.HCM dường như không còn sản phẩm để bán cho cả NĐT và người ở thực. Cá biệt, có một số dự án chào giá thứ cấp chênh từ 20-30% so với đầu năm 2018 nhưng vẫn không có sản phẩm để bán ra.
+
+Ông Sử Ngọc Khương, Giám đốc Đầu tư Công ty Savills Việt Nam cho rằng, thị trường căn hộ ở Tp.HCM lộ diện nhiều dấu hiệu giảm sút. Tuy nhiên, từ trước đến nay và cả tương lai, phần lớn nguồn cung căn hộ hạng C đáp ứng nhu cầu ở thực tế của đông đảo người dân luôn được săn đón. Vì thế, quy mô thị trường căn hộ Tp.HCM vẫn đang khá ổn định và sẽ tiếp tục phát triển. Dự báo trong 3 năm tới, phân khúc căn hộ hạng C sẽ chiếm 60% thị phần nguồn cung tương lai.
+
+Tuy vậy, thực tế, những hạn chế về chính sách phát triển dự án mới ở giai đoạn này có thể sẽ phần nào tiếp tục tác động đến nguồn cung tương lai của thị trường BĐS Tp.HCM. Những hệ lụy xung quanh vấn đề này có thể xảy ra.
