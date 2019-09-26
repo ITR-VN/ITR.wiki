@@ -1,0 +1,5 @@
+Các [căn hộ picity high park q12](https://gitlab.com/itrvn/itr-wowonder/wikis/du-an-chuan-xanh-tay-bac-saigon) linh hoạt như 48, 57 và 79m2, đáp ứng nhu cầu sử dụng của nhiều khác hàng. Tổng số căn hộ dự án là 2.577 căn. Tất cả căn hộ theo chuẩn 4 sao khi được tư vấn - thiết kế kiến trúc cảnh quan bởi các công ty hàng đầu của Mỹ và Hong Kong. Nhờ đó, 100% căn hộ tại Picity High Park bố trí thông minh, tối ưu công năng sử dụng, dễ dàng đón ánh sáng và luồng gió tự nhiên.
+
+Picity High Park do Công ty TNHH MTV Đầu tư Phát triển Gia Cư, thuộc Tập đoàn Pi Group làm chủ đầu tư.
+
+[picity q12](https://www.liketly.com/marketplace/69227/picity-high-park-thanh-xuan/) có tổng diện tích đất 86.000m2, mật độ xây dựng chiếm khoảng 23%. 77% diện tích còn lại chủ đầu tư dành cho mảng xanh, công viên. Nội khu dự án là hệ thống tiện ích ích hồ bơi có chiều dài chuẩn Olympic, khu công viên cây xanh rộng 3 hecta, đường chạy bộ dài 3km, khu thương mại shophouse, cảnh quan trung tâm, khu sinh hoạt cộng đồng, khu nướng BBQ, phòng tập thể dục đa chức năng...
