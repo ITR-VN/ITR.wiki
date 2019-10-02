@@ -1,0 +1,10 @@
+Preparing to welcome the New Year 2020, the money exchange service for Tet holiday starts to bloom in 2020.
+The banks all said that there was no new money, causing the Tet holiday to increase. Worth mentioning is that in the bank (NH) there is no outside service is not lacking.
+"The bank doesn't print, exchange fees for chat money."
+Mr. Ngo, in charge of corporate customers (DN) in District 7 (Ho Chi Minh City), said an enterprise needs to exchange about VND 500 million for new employee salaries but bonuses. Large prices of VND 500,000, VND 200,000, VND 100,000 can be made, rather than VND 50,000 or less. Especially the par value of VND 10,000 is not available. Ask 1, 2 NH acquaintances, all receive answers without new money, the smaller the face value, the harder.
+But the money exchange service is not missing. On the morning of January 27, we contacted by phone with a money exchange service, a male picked up and reported: “The fee for changing the face value of VND 10,000 increased to 10% (about 2% of the previous week, approximately 8% - PV). This is scarce. How many newspapers do we change and prepare the address for your party to arrange delivery ”.
+
+Not only does the VND 10,000 type increase fees but the face value of VND 50,000 also increases from 7% to 8 - 9% (exchanging 1 million VND for a fee of 80,000 - 90,000 VND - PV). Contact one more money exchange on Facebook named Tham, this person quotes the change of face value of VND 5,000 and VND 10,000 with a 10% fee.
+“I live in Dak Lak but the new money cannot be transferred to the delivery service, so I send it to someone to come and take it. The number of children is available, I will inform you in advance, ”Tham said.
+In Hanoi, Ha Trung and Dinh Le areas around the banks of Hoan Kiem, the "exchangers" exchanged money and did not dare to operate publicly. Money is stored in the trunk of the car, in iced tea shops. When the guests asked, 4-5 women covered with masks closed up to greet. "This year, I still do not print money under 10,000 VND, I want to exchange 1,000, 2,000 or 5,000 chats."
+source việt Nam [ tiền 2 usd có hình con chuột ](https://tienquocte.net/tien-li-xi-tet)
