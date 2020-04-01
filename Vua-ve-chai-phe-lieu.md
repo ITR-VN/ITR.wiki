@@ -1,0 +1,14 @@
+Vụ nổ tại xã Văn Môn (huyện Yên Phong, tỉnh Bắc Ninh) vào ngày 3-1 làm 10 người thương vong là tiếng chuông cảnh báo về mối nguy hiểm thường trực tại các cửa hàng [phe lieu thu mua nhom](https://congngheseo.net/nhom-nhua-nghia-tinh.t16353.html) nằm trong những khu dân cư
+Vụ nổ bãi thu mua phế liệu tại thôn Quan Độ, xã Văn Môn (huyện Yên Phong, tỉnh Bắc Ninh) ngày 3-1, khiến 2 em nhỏ tử vong, 7 người bị thương được xác định không phải là lần đầu xảy ra ở các vựa phế liệu. Chủ tịch UBND tỉnh Bắc Ninh Nguyễn Tử Quỳnh cho biết nguyên nhân ban đầu của vụ nổ lớn tại xã Văn Môn là do người dân mua vật liệu nổ về đây để chế xuất phế liệu.
+
+Phát hiện thêm nhiều kho "hàng lạ từ cửa hàng [thu mua phe lieu gia cao hcm](https://www.google.com/maps/place/Thu+Mua+Ph%E1%BA%BF+Li%E1%BB%87u+%C4%90%E1%BB%93ng,+Nh%C3%B4m,+S%E1%BA%AFt+Gi%C3%A1+Cao/@10.8531321,106.7639889,17z/data=!3m1!4b1!4m5!3m4!1s0x0:0x4b6efe6c10113637!8m2!3d10.8531321!4d106.7661776)"
+
+Đến cuối ngày 3-1, người dân xã Văn Môn và khu vực xung quanh vẫn chưa hết bàng hoàng về vụ nổ kinh hoàng và lo sợ hiểm họa từ các bãi, kho phế liệu trên địa bàn.
+
+Nhớ lại vụ nổ này, người dân Quan Độ cho hay vào hơn 4 giờ ngày 3-1, họ bất ngờ bị đánh thức bởi tiếng nổ như bom. Mọi thứ đảo lộn, nhà rung, kính vỡ, mái ngói bay khắp nơi; trần, nóc của nhiều ngôi nhà sập xuống… do mảnh đạn và sức công phá của thuốc nổ. Vụ nổ kinh hoàng này để lại một hố sâu rộng hàng chục mét vuông và kéo sập hoàn toàn 5 ngôi nhà, làm hư hại hàng chục ngôi nhà khác. Đau đớn hơn, vụ nổ đã làm 2 cháu bé tử vong tại chỗ và 7 người bị thương. Ngay chiều cùng ngày, một thợ mộc tên Hà (quê Thanh Hóa) làm việc gần hiện trường nhặt những viên đạn văng ra trên đường, bất ngờ đạn nổ gây thương tích nặng.
+
+Anh Nguyễn Văn Lợi và chị Đặng Thị Thắm chờ đợi 10 năm mới có được đứa con trai hơn 1 tuổi, nhưng rồi người mẹ này phải vĩnh viễn mất con. Còn vợ chồng anh Đặng Đình Tiến và chị Lưu Thị Sen đang nhập viện vẫn chưa biết con gái 2 tuổi của mình đã chết trong vụ nổ.
+
+Đến tối cùng ngày, Công an tỉnh Bắc Ninh đã ra quyết định khởi tố vụ án, khởi tố bị can và lệnh bắt tạm giam đối với ông Nguyễn Văn Tiến (54 tuổi), chủ vựa [phe lieu thu mua sat](https://gforum.vn/115-tan-gau-thu-gian/10379-nguoi-lang-lu-luot-theo-nghiep.html) trên, về hành vi "Tàng trữ, mua bán trái phép vũ khí quân dụng".
+
+Cũng tại xã Văn Môn, lực lượng chức năng còn phát hiện một nhà kho nghi có chứa vật liệu gây nổ khác cạnh hiện trường vụ nổ trên. Đại tá Vũ Xuân Lộc, Trưởng Công an huyện Yên Phong, cho biết các phòng nghiệp vụ của Công an tỉnh đang phối hợp kiểm tra một loạt cơ sở tái chế phế liệu tại xã Văn Môn vì đã phát hiện nhiều kho [phe lieu thu mua dong](https://vietketnoi.net/read-blog/220_ve-chai-thoat-ngheo.html) "hàng lạ". Kho này được quây kín bằng tôn, bên trong có nhiều thùng màu xanh lá cây hình dáng giống như hòm đạn.
