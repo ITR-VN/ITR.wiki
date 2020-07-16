@@ -1,0 +1,12 @@
+Thông tin nhiều dự án sẽ được phát triển tại Hồ Tràm thời gian qua đã làm sôi động thị trường BĐS Bà Rịa - Vũng Tàu.
+
+Đây là khu vực có sự phát triển BĐS nghỉ dưỡng cực kỳ sôi nổi, hứa hẹn thay đổi về một điểm đến du lịch - giải trí hiện đại nổi bật tại Bà Rịa - Vũng Tàu trong vài năm tới.
+Kết nối giao thông tạo sức bật mạnh mẽ cho BĐS Bà Rịa
+Thời gian qua, tỉnh Bà Rịa - Vũng Tàu (BR-VT) tích cực kêu gọi các doanh nghiệp (DN) đầu tư vào lĩnh vực phát triển BĐS nghỉ dưỡng cao cấp cho Hồ Tràm. Đây là vùng đất với bờ biển dài hoang sơ, có rừng nguyên sinh và khí hậu tuyệt vời. Đặc biệt, Hồ Tràm rất gần với TP.HCM, có thể hấp dẫn lượng du khách lớn từ vùng Đông và Tây Nam. Lãnh đạo tỉnh ưu tiên và tạo điều kiện cho các DN triển khai dự án đồng bộ, chất lượng cao, gia tăng trải nghiệm để kích thích nhu cầu du lịch, đóng góp vào lực phát triển chung cho tỉnh và khu vực.
+Để thu hút đầu tư, tỉnh [Bà Rịa - Vũng Tàu](http://www.osimi.net/search/label/ba-ria-vung-tau) tích cực lên kế hoạch và triển khai các dự án giao thông cho khu vực này. Cụ thể, UBND tỉnh BR-VT vừa trình Chính phủ báo cáo nghiên cứu tiền khả thi dự án đường cao tốc Biên Hòa - Vũng Tàu, tổng chiều dài 62,8 km.
+
+Bên cạnh đó [leman cap residence](https://du-an-leman-cap-residence-vung-tau.business.site/), khu đô thị sinh thái Tây Nam - dự án liên doanh giữa Tập đoàn [novaworld-ho-tram](https://chungcu.cc/blog/tag/novaworld-ho-tram)cùng Công ty Đầu tư Đất Tâm cũng được UBND tỉnh chấp thuận chủ trương khảo sát, lập kế hoạch đầu tư cho dự án. Về phương án quy hoạch, khu đô thị sinh thái Tây Nam sẽ là một đại đô thị có quy mô 1.800ha nằm mặt tiền Quốc lộ 51, thuộc phường Long Hương, Bà Rịa. Lợi thế của khu vực này là có diện tích mặt nước tự nhiên lên tới 400ha, kết hợp với sông Long Hòa và sông Dinh. Dự án nằm ngay cửa ngõ vào thành phố Vũng Tàu, cách TP HCM hơn 1 tiếng chạy xe.
+
+Đại diện Novaland cho biết Tập đoàn hiện xây dựng ý tưởng một khu đô thị sinh thái kiểu mẫu, tận dụng diện tích mặt nước để tạo hệ thống kênh rạch kết nối với từng khu nhà ở, qua đó tạo nên cảnh quan thiên nhiên mới lạ, thanh bình cho khu đô thị. Tổng thể dự án sẽ gồm 7 khu làng có phong cách kiến trúc riêng biệt đậm nét châu Âu như làng Pháp, Tây Ban Nha, Morocco, Hy Lạp, Hà Lan...
+
+"Tại buổi gặp mặt trao đổi với lãnh đạo tỉnh ủy, tập đoàn một lần nữa khẳng định quyết tâm tham gia đấu thầu cũng như cam kết sẽ triển khai đầu tư nhanh chóng ngay khi trúng thầu các dự án Safari Hồ Tràm và Khu đô thị sinh thái Tây Nam", đại diện doanh nghiệp nhấn mạnh. 
