@@ -1,0 +1,9 @@
+Ngoài ra, những đồng 2 đô la thuộc các năm khác cũng có những dấu hiệu tương tự: [2 usd con trau](http://shoptienlixitet.itvi.cc/2020/07/2-usd-hinh-con-trau.html), 2 đô la năm 1917,1928 được quan niệm càng cổ càng may mắn gấp bội, 2 đô la năm 1963 in dấu mộc đỏ - biểu tượng của may mắn.
+
+Tờ 2 đô la còn may mắn theo văn hóa phương Đông.
+Còn trong văn hóa phương Đông, số 2 là một con số tượng trưng cho sự may mắn. Con số 2 có ý nghĩa là một cặp đôi, sự cân bằng, bền vững, nó còn có ý nghĩa là sự cân bằng âm dương kết hợp tạo thành thái lưu hay là nguồn gốc của vạn vật [xu hinh con trau](http://shoptienlixitet.itvi.cc/2020/07/tien-xu-hinh-con-trau.html).
+
+Có thể nói tờ 2 đô la cho đến bây giờ vẫn được săn đuổi và khao khát nhất thế giới, tin tức về sự may mắn của tờ 2 đô còn lan rộng đến những quốc gia khác, trong có có cả Việt Nam.
+
+Tờ 2 đô la, nhất là tờ 2 đô la năm 1976, tựa như một “vật quý” thường được nhiều người cất giữ trong ví (hay bóp). Một điều thú vị là tờ tiền này không chỉ được ưa chuộng ở Tây phương, mà nó cũng thường được người Đông phương tặng trong dịp đặc biệt, chẳng hạn như Tết Nguyên Đán [tien hinh con trau](http://shoptienlixitet.itvi.cc/2020/07/tien-li-xi-tet-hinh-con-trau.html) [tien li xi tet 2021](http://shoptienlixitet.itvi.cc/search/label/tien-li-xi-tet-2021)
+Như chúng ta đã biết, mệnh giá 2 USD rơi vào khoảng 44.000 VND (tính theo năm 2016). Thế nhưng, ngày nay, có người sẵn sàng bỏ ra cả tiền triệu để có được tờ 2 đô la, đặc biệt với những tờ tiền có số series đẹp. Điều này chứng tỏ tờ 2 đô la có nhiều ý nghĩa hơn là một đồng tiền đơn thuần. Đằng sau mệnh giá 2 USD kia ẩn chứa điều gì khiến nó được “sủng ái” trong xã hội như vậy? Có năm lý do chính.
